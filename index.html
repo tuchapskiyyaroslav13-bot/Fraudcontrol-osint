@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fraud-Control OSINT Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="FRAUD CONTROL: an independent OSINT project. Interactive map of the ecosystem: Telegram channel, forum, chat, TikTok, visualization.">
+<meta name="theme-color" content="#050505">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fraud-Control">
+<meta property="og:title" content="Fraud-Control OSINT Hub">
+<meta property="og:description" content="Independent OSINT project. Search. Verify. Analyze. Inform.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- After you get a domain: add <link rel="canonical" href="https://YOUR-DOMAIN/"> and make og:image an absolute URL -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="hc"><button class="b" id="mn" aria-label="Меню">☰ Меню</button><button class="b" id="ab">About</button></div>
+ <img src="logo.jpg" alt="Логотип Fraud Control">
+ <div class="hc r"><button class="b" id="lg">Language</button><button class="b" id="th">Light</button></div>
+</header>
+<main>
+<div class="sec"><div class="section-index" id="mi"></div><div class="map-caption"><span><strong>FRAUD CONTROL</strong> / STRUCTURE</span><span id="mc"></span></div></div>
+<section class="frame" id="frame"><svg id="svg" role="img" aria-label="Карта Fraud Control"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z"/></marker></defs><g id="g"></g></svg><div id="hint">Tap a dot</div></section>
+<section class="about" id="about"></section>
+<section class="section-wrap" id="eco"></section>
+<section class="section-wrap" id="prin"></section>
+</main>
+<footer class="footer"><span>© FRAUD CONTROL · Independent OSINT initiative</span><span><a href="https://t.me/thefraudcontrol" target="_blank" rel="noopener">Telegram</a> &nbsp;·&nbsp; <a href="https://t.me/forumfraud" target="_blank" rel="noopener">Forum</a> &nbsp;·&nbsp; <a href="https://intfigure.t.me" target="_blank" rel="noopener">Contact</a></span></footer>
+<div class="sheet" id="sh"><div class="card" role="dialog" aria-modal="true"><div id="pc"></div><div class="row"><a class="b" id="pl" target="_blank" rel="noopener">Открыть</a><button class="b" id="px">Закрыть</button></div></div></div>
+<noscript><p style="padding:24px;font-family:Arial,sans-serif">Please enable JavaScript to view the interactive map. Telegram: <a href="https://t.me/thefraudcontrol">t.me/thefraudcontrol</a> · Forum: <a href="https://t.me/forumfraud">t.me/forumfraud</a></p></noscript>
+<script src="d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
